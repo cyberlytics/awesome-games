@@ -19,6 +19,7 @@
 - [Best Of](#best-of)
 - [Open Source Games](#open-source-games)
 - [Abandonware](#abandonware)
+- [Browser Games](#browser-games)
 - [Footer](#footer)
 
 <!-- tocstop -->
@@ -49,6 +50,14 @@
 
 - [MyAbandonWare](https://www.myabandonware.com/game/)
 - [HomeOfTheUnderdogs](https://homeoftheunderdogs.net/)
+
+## Browser Games
+
+- [Ant Games](https://antgames.ai/) - Free original browser games with no sign-up, nothing to install, and no pay to win:
+	- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - 3D warship builder and space auto battler with 289 parts, 30 hulls, and a 1000-place ladder.
+	- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Physics bridge-building simulation with stress color visualization, slow-motion break replay, 60 levels, sandbox, and editor.
+	- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - Move-only arena brawler with a swinging chained iron ball, 26 cards, and 10 nights.
+	- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - Space survivor-like roguelite with orbiting worlds as weapons, alignment beams, 5 epochs, and endless mode.
 
 <footer>
 
